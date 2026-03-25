@@ -1,0 +1,26 @@
+{
+  "name": "ctf-ai-assistant",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AI-powered CTF competition assistant — chat-based, vision-enabled, covering 8 cybersecurity domains",
+  "author": "std14417-hub",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .jsx,.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.17.0",
+    "vite": "^6.0.5"
+  }
+}
